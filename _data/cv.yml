@@ -1,0 +1,112 @@
+# Content of the CV page. Keep in sync with assets/pdf/cv.pdf.
+cv:
+  sections:
+    Experience:
+      - position: "Music and Art Learning (MALer) Lab"
+        company: "Sogang University"
+        url: https://malerlab.github.io/
+        start_date: "2024-06"
+        summary: "Advisor: Prof. Dasaem Jeong · June 2024 – Present"
+        highlights:
+          - "Built the score-driven singing voice synthesis system for pansori, a Korean vocal tradition, by turning 387 unannotated recordings into 28.9 h of aligned training data and developing a composition tool whose output is ~3× closer to held-out recordings than general song models. (AMIW 2026)"
+          - "Curated a 46-hour, expert-annotated frame-level dataset of pansori modes and built a multi-representation classifier (mel spectrogram, F0, MIDI, SSL embeddings) for it. (ISMIR 2026, first author)"
+          - "Designed leakage-controlled splits showing the models generalize to unseen repertoire (2.1–3.6 F1 drop), and validated cross-modal errors against published musicological analyses."
+          - "Designed an audio–score alignment pipeline to analyze mode and ornamentation in pansori, revealing distinct pitch distributions between modes and recurring ornamentation patterns across sections. (ISMIR 2024 LBD)"
+      - position: "Professor Hao-Wen Dong's Research Lab"
+        company: "University of Michigan"
+        url: https://hermandong.com/
+        start_date: "2026-07"
+        summary: "Advisor: Prof. Hao-Wen (Herman) Dong · July 2026 – Present"
+        highlights:
+          - "Defining film sound effect recommendation as a new task and developing a multi-agent VLM/LLM framework that recommends sound effects, fine-tuned on 200 films with separated SFX stems as label-free supervision."
+      - position: "Music and Audio Computing (MAC) Lab"
+        company: "KAIST"
+        url: https://mac.kaist.ac.kr/
+        start_date: "2026-07"
+        summary: "Advisor: Prof. Juhan Nam · July 2026 – Present"
+        highlights:
+          - "Designed an HCI user study to evaluate perceived player authorship in real-time piano performances, comparing how different generation conditions influence users' sense of creative ownership and control."
+      - position: "Computational and Cognitive Musicology Lab (CCML)"
+        company: "Georgia Tech"
+        url: https://ccml.gtcmt.gatech.edu/
+        start_date: "2025-08"
+        end_date: "2026-05"
+        summary: "Advisor: Prof. Claire Arthur · August 2025 – May 2026"
+        highlights:
+          - "Conducted a cross-cultural listening study with 148 English- and Korean-speaking participants, collecting 2,624 descriptions of 200 AI-generated music clips to examine the gap between prompting and perception."
+          - "Applied a human-derived taxonomy, LLM-assisted annotation, and statistical and semantic analyses, revealing that narrative-heavy prompts show greater misalignment and musical descriptions vary across cultures."
+      - position: "Sony Computer Science Laboratories"
+        url: https://www.sonycsl.co.jp/
+        start_date: "2025-01"
+        end_date: "2025-12"
+        summary: "Mentors: Taketo Akama, Natalia Polouliakh · January 2025 – December 2025"
+        highlights:
+          - "Built multi-modal generative audio system (ControlNet adapter over AudioLDM diffusion) mapping 3D pose and text to synchronized audio; prototyped and evaluated novel algorithms in PyTorch."
+          - "Designed a two-stage dance-to-music framework with beat-guided contrastive pretraining and a temporal-maximization alignment objective improving dance-alignment Beat Alignment Score 0.194→0.234 and cutting Frechet Audio Distance 6.90→4.56 vs. prior SOTA."
+          - "Evaluated cross-modal synchrony via large-scale multimodal motion-audio benchmarks and a quantitative study; achieved state-of-the-art results in perceptual dance-music alignment and audio fidelity metrics."
+      - position: "Music & Entertainment Technology Lab (MET-lab)"
+        company: "Drexel University"
+        url: https://www.met-lab.org/
+        start_date: "2023-02"
+        end_date: "2024-06"
+        summary: "Advisor: Prof. Youngmoo Kim · February 2023 – June 2024"
+        highlights:
+          - "[Music: Not Impossible](https://www.notimpossible.com/music-not-impossible) - Co-developed ML-driven audio processing system for vibrotactile hardware, handling real-time audio input on resource-constrained devices. (NEMISIG 2024)"
+          - "MusicBox - Built a web-based multiplayer game that crowdsources free-form music descriptions for training and evaluation data. (NEMISIG 2024)"
+
+    Education:
+      - institution: "Georgia Institute of Technology"
+        location: "Atlanta, GA"
+        studyType: "M.S. in Music Technology"
+        start_date: "2024-08"
+        end_date: "2026-05"
+      - institution: "Drexel University"
+        location: "Philadelphia, PA"
+        studyType: "B.S. in Music Industry"
+        area: "Minors in Computer Science and Business Administration"
+        start_date: "2019-09"
+        end_date: "2024-06"
+        highlights:
+          - "Completed in 2 years 9 months of enrollment, including an 18-month leave for mandatory military service"
+
+    Honors and Awards:
+      - title: "Author Grant for ISMIR 2026"
+        date: "2026-08"
+      - title: "Dean's List"
+        awarder: "Drexel University"
+        date: "2019 – 2024"
+      - title: "The Carl Bucholz Award for Civic Engagement"
+        awarder: "Drexel University"
+        date: "2023-12"
+        url: https://drexel.edu/studentlife/activities-involvement/programs-traditions/student-life-awards/scholarships-awards
+      - title: "A.J. Drexel Scholarship, Westphal Portfolio Scholarship"
+        awarder: "Drexel University"
+        date: "2019-09"
+        url: https://drexel.edu/drexelcentral/finaid/grants/undergraduate-scholarships
+
+    Academic Service:
+      - bullet: "Reviewer, IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2027"
+      - bullet: "Reviewer, International Society for Music Information Retrieval Conference (ISMIR), 2026"
+
+    Skills:
+      - name: "Programming Languages"
+        keywords: ["Python", "JavaScript/TypeScript", "R", "C/C++/C#"]
+      - name: "ML Methods"
+        keywords: ["Diffusion Models", "Transformers", "CNN/RNN", "Contrastive & Multimodal Learning", "LLM"]
+      - name: "Audio and Music"
+        keywords: ["librosa", "torchaudio", "madmom", "pretty_midi", "Max/MSP", "Wwise", "Ableton Live", "Logic Pro"]
+      - name: "Tools & Libraries"
+        keywords: ["PyTorch", "NumPy", "Pandas", "Git", "Weights & Biases", "Claude Code", "Codex"]
+
+    Selected Courses:
+      - label: "Georgia Institute of Technology"
+        details: "Computational Data Analysis, Linear Algebra, Statistical Methods, Equation Modeling, Audio Content Analysis, Digital Signal Processing for Music, Computational Symbolic Music Analysis, Music Perception & Cognition"
+      - label: "Drexel University"
+        details: "Machine Learning, Data Structures, Mathematical Foundations of Computer Science, Computer Game Design & Development, Advanced Programming Tools, Business Statistics, Audio Plug-In Design, Audio for Video, Scoring to Picture, Mixing and Mastering, Sound Recording"
+
+    Teaching & Outreach:
+      - bullet: "**Music Production Instructor & Studio Manager**, ExCITe Center at Drexel University (July 2023 – May 2024). Taught music programming (EarSketch, Python/JavaScript) and music production (Ableton Live / Logic Pro) to 20+ local middle school students. Managed recording studio operations and equipment for student sessions."
+
+    Musical Experience:
+      - bullet: "**Sound Lead, [Terra Inferno](https://store.steampowered.com/app/3019380/Terra_Inferno/)**, Ravenous Forge (September 2023 – May 2024). Composed 5 original tracks and designed 200+ sound assets for a computer game published on Steam, implementing interactive audio in Wwise."
+      - bullet: "**Clarinetist, Live Audio Engineer**, Republic of Korea Army Band (November 2020 – May 2022). Performed clarinet and ran live sound (mixing, system setup) for official military ceremonies and public concerts during mandatory military service in Korea."
